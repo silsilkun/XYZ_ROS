@@ -1,0 +1,200 @@
+[12/01 18:01:52.794593][debug][2905][Context.cpp:31] Context creating. work_dir=/home/storagy/Soohwan/src/testRos
+[12/01 18:01:52.794624][debug][2905][Context.cpp:50] Config file version=1.1
+[12/01 18:01:52.795357][debug][2905][FrameBufferManager.cpp:23] Max global frame buffer size updated! size=2048.000MB
+[12/01 18:01:52.795377][info][2905][Context.cpp:69] Context created with config: /home/storagy/Desktop/storagy_ws/install/orbbec_camera/share/orbbec_camera/config/OrbbecSDKConfig_v1.0.xml
+[12/01 18:01:52.795393][info][2905][Context.cpp:74] Context work_dir=/home/storagy/Soohwan/src/testRos
+[12/01 18:01:52.795396][info][2905][Context.cpp:77] 	- SDK version: 1.9.4
+[12/01 18:01:52.795399][info][2905][Context.cpp:78] 	- SDK stage version: main
+[12/01 18:01:52.795405][info][2905][Context.cpp:82] get config EnumerateNetDevice:false
+[12/01 18:01:52.795409][debug][2905][DeviceManager.cpp:30] DeviceManager init ...
+[12/01 18:01:52.795411][info][2905][LinuxPal.cpp:38] createObPal: create LinuxPal!
+[12/01 18:01:52.797181][debug][2905][DeviceManager.cpp:34] Enable USB Device Enumerator ...
+[12/01 18:01:52.881187][debug][2905][EnumeratorLibusb.cpp:323] queryDevicesInfo done!
+[12/01 18:01:52.881256][debug][2905][ObV4lDevice.cpp:346] Found video4linux: video1
+[12/01 18:01:52.881526][debug][2905][ObV4lDevice.cpp:346] Found video4linux: video0
+[12/01 18:01:52.887310][debug][2905][UsbDeviceEnumerator.cpp:161] Current usb device port list:
+[12/01 18:01:52.887526][debug][2905][UsbDeviceEnumerator.cpp:164]  - 1-2.2-7.0 | Orbbec(R) Astra(TM) 3D Camera(F) Depth
+[12/01 18:01:52.887578][debug][2905][UsbDeviceEnumerator.cpp:164]  - 1-2.1-5.0 | USB Camera
+[12/01 18:01:52.887666][warning][2905][OpenNIDeviceInfo.cpp:186] New openni device matched.
+[12/01 18:01:52.887798][info][2905][LinuxPal.cpp:112] Create PollingDeviceWatcher!
+[12/01 18:01:52.887850][debug][2905][UsbDeviceEnumerator.cpp:69] Found 1 device(s):
+[12/01 18:01:52.887891][debug][2905][UsbDeviceEnumerator.cpp:72]   - Name: SV1301S_U3, PID: 0x0614, SN/ID: , connection: USB2.0
+[12/01 18:01:52.887972][info][2905][DeviceManager.cpp:15] Current found device(s): (1)
+[12/01 18:01:52.888019][info][2905][DeviceManager.cpp:24] 	- Name: SV1301S_U3, PID: 0x0614, SN/ID: , Connection: USB2.0
+[12/01 18:01:52.888060][debug][2905][DeviceManager.cpp:55] DeviceManager construct done!
+[12/01 18:01:52.892377][info][2905][DeviceManager.cpp:310] Enable net device enumeration: false
+[12/01 18:01:52.900269][info][3100][OpenNIHostProtocol.cpp:567] Hardware versions: FW=5.8.23 (14), HW=0, Chip=7, Sensor=0, SYS=12
+[12/01 18:01:52.901363][error][3100][OpenNIHostProtocol.cpp:584] Get usb core type failed!
+[12/01 18:01:52.908271][info][3100][OpenNISensorFirmware.cpp:1185] Sensor serial number:AY2MC31024F
+[12/01 18:01:52.909258][info][3100][OpenNISensorFirmware.cpp:1213] Firmware version RD3013
+[12/01 18:01:52.909633][info][3100][OpenNISensorFirmware.cpp:1219] Device frequency 50
+[12/01 18:01:52.969582][error][3100][OpenNIHostProtocol.cpp:957] Host Protocol sub cmd not supported!
+[12/01 18:01:52.969674][warning][3100][OpenNISensorFirmware.cpp:153] OpenNI2 camera don't support Watchdog function!
+[12/01 18:01:52.969811][info][3100][AbstractDevice.cpp:124] 	- Firmware version: RD3013
+[12/01 18:01:52.969924][info][3100][OpenNIDevice.cpp:33] OpenNI device created! PID: 0x0614, SN: AY2MC31024F
+[12/01 18:01:52.969972][info][3100][DeviceManager.cpp:157] Device created successfully! Name: SV1301S_U3, PID: 0x0614, SN/ID: 
+[12/01 18:01:52.984790][info][3100][OpenNIDevice.cpp:692] IR sensor has been created!
+[12/01 18:01:53.005878][info][3100][OpenNIDevice.cpp:645] Color sensor has been created!
+[12/01 18:01:53.006108][info][3100][OpenNIDevice.cpp:566] Depth sensor has been created!
+[12/01 18:01:53.047509][info][3100][Pipeline.cpp:44] Pipeline created with device: {name: SV1301S_U3, sn: AY2MC31024F}, @0x7C1C14263300
+[12/01 18:01:53.048008][info][3100][Pipeline.cpp:239] Try to start streams!
+[12/01 18:01:53.064693][info][3100][VideoSensor.cpp:662] start OB_SENSOR_COLOR stream with profile: {type: OB_STREAM_COLOR, format: OB_FORMAT_MJPG, width: 640, height: 480, fps: 30}
+[12/01 18:01:53.518747][info][3100][Pipeline.cpp:252] Start streams done!
+[12/01 18:01:53.518783][info][3100][Pipeline.cpp:235] Pipeline start done!
+[12/01 18:02:02.894890][info][2905][Pipeline.cpp:362] Try to stop pipeline!
+[12/01 18:02:02.894973][info][2905][Pipeline.cpp:334] Try to stop streams!
+[12/01 18:02:02.965626][info][2905][VideoSensor.cpp:771] Video sensor stopped, @OB_SENSOR_COLOR
+[12/01 18:02:02.965655][info][2905][Pipeline.cpp:347] Sensor stream stopped, sensorType=OB_SENSOR_COLOR
+[12/01 18:02:03.068464][warning][3114][OpenNIUSBLinux.cpp:244] Endpoint  0x82, Buffer4: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:02:03.168867][warning][3114][OpenNIUSBLinux.cpp:244] Endpoint  0x82, Buffer0: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:02:03.169006][warning][3114][OpenNIUSBLinux.cpp:203] exist(0) read thread(1)
+[12/01 18:02:03.169213][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169272][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169294][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169313][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169331][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169349][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169367][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169385][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169403][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169421][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169438][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169456][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169474][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169492][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169510][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.169527][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.171472][error][2905][OpenNIVideoSensor.cpp:715] OpenNI IR  stream stop failed!
+[12/01 18:02:03.172062][error][2905][OpenNIVideoSensor.cpp:731] OpenNI IR stream stop completed.
+[12/01 18:02:03.172143][info][2905][Pipeline.cpp:347] Sensor stream stopped, sensorType=OB_SENSOR_IR
+[12/01 18:02:03.287881][warning][3113][OpenNIUSBLinux.cpp:244] Endpoint  0x81, Buffer9: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:02:03.388226][warning][3113][OpenNIUSBLinux.cpp:244] Endpoint  0x81, Buffer7: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:02:03.388337][warning][3113][OpenNIUSBLinux.cpp:203] exist(0) read thread(8)
+[12/01 18:02:03.388557][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388604][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388623][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388639][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388654][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388669][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388684][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388699][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388715][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388730][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388745][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388759][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388774][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388790][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388805][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.388819][warning][2905][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:02:03.389981][error][2905][OpenNIVideoSensor.cpp:715] OpenNI Depth  stream stop failed!
+[12/01 18:02:03.391905][error][2905][OpenNIVideoSensor.cpp:731] OpenNI Depth stream stop completed.
+[12/01 18:02:03.391969][info][2905][Pipeline.cpp:347] Sensor stream stopped, sensorType=OB_SENSOR_DEPTH
+[12/01 18:02:03.391987][info][2905][Pipeline.cpp:353] Stop streams done!
+[12/01 18:02:03.392620][info][2905][Pipeline.cpp:391] Stop pipeline done!
+[12/01 18:02:03.428841][info][2905][Pipeline.cpp:72] Pipeline destroyed! @0x7C1C14263300
+[12/01 18:02:03.429891][info][2905][OpenNIDevice.cpp:37] OpenNI device destroyed! PID: 0x0614, SN: AY2MC31024F
+[12/01 18:02:03.429932][info][2905][OpenNIVideoSensor.cpp:1070] OpenNIVideoSensor destroyed! sensorType=OB_SENSOR_IR
+[12/01 18:02:03.429952][info][2905][VideoSensor.cpp:335] VideoSensor destroyed, @OB_SENSOR_COLOR
+[12/01 18:02:03.429966][info][2905][OpenNIVideoSensor.cpp:1070] OpenNIVideoSensor destroyed! sensorType=OB_SENSOR_DEPTH
+[12/01 18:02:03.430323][info][2905][ObUvcDevice.cpp:70] uvc_close done.
+[12/01 18:02:03.430351][info][2905][ObUvcDevice.cpp:72] ~ObUvcDevice done
+[12/01 18:02:03.436161][info][2905][Context.cpp:90] Context destroyed
+[12/01 18:02:08.053831][debug][3239][Context.cpp:31] Context creating. work_dir=/home/storagy/Soohwan/src/testRos
+[12/01 18:02:08.053868][debug][3239][Context.cpp:50] Config file version=1.1
+[12/01 18:02:08.053884][debug][3239][FrameBufferManager.cpp:23] Max global frame buffer size updated! size=2048.000MB
+[12/01 18:02:08.053896][info][3239][Context.cpp:69] Context created with config: /home/storagy/Desktop/storagy_ws/install/orbbec_camera/share/orbbec_camera/config/OrbbecSDKConfig_v1.0.xml
+[12/01 18:02:08.053911][info][3239][Context.cpp:74] Context work_dir=/home/storagy/Soohwan/src/testRos
+[12/01 18:02:08.053914][info][3239][Context.cpp:77] 	- SDK version: 1.9.4
+[12/01 18:02:08.053917][info][3239][Context.cpp:78] 	- SDK stage version: main
+[12/01 18:02:08.053922][info][3239][Context.cpp:82] get config EnumerateNetDevice:false
+[12/01 18:02:08.053926][debug][3239][DeviceManager.cpp:30] DeviceManager init ...
+[12/01 18:02:08.053928][info][3239][LinuxPal.cpp:38] createObPal: create LinuxPal!
+[12/01 18:02:08.054434][debug][3239][DeviceManager.cpp:34] Enable USB Device Enumerator ...
+[12/01 18:02:08.128263][debug][3239][EnumeratorLibusb.cpp:323] queryDevicesInfo done!
+[12/01 18:02:08.128324][debug][3239][UsbDeviceEnumerator.cpp:161] Current usb device port list:
+[12/01 18:02:08.128331][debug][3239][UsbDeviceEnumerator.cpp:164]  - 1-2.2-7.0 | Orbbec(R) Astra(TM) 3D Camera(F) Depth
+[12/01 18:02:08.128334][debug][3239][UsbDeviceEnumerator.cpp:164]  - 1-2.1-5.0 | USB Camera
+[12/01 18:02:08.128344][warning][3239][OpenNIDeviceInfo.cpp:186] New openni device matched.
+[12/01 18:02:08.128420][info][3239][LinuxPal.cpp:112] Create PollingDeviceWatcher!
+[12/01 18:02:08.128429][debug][3239][UsbDeviceEnumerator.cpp:69] Found 1 device(s):
+[12/01 18:02:08.128434][debug][3239][UsbDeviceEnumerator.cpp:72]   - Name: SV1301S_U3, PID: 0x0614, SN/ID: , connection: USB2.0
+[12/01 18:02:08.128443][info][3239][DeviceManager.cpp:15] Current found device(s): (1)
+[12/01 18:02:08.128448][info][3239][DeviceManager.cpp:24] 	- Name: SV1301S_U3, PID: 0x0614, SN/ID: , Connection: USB2.0
+[12/01 18:02:08.128452][debug][3239][DeviceManager.cpp:55] DeviceManager construct done!
+[12/01 18:02:08.128821][info][3239][DeviceManager.cpp:310] Enable net device enumeration: false
+[12/01 18:02:08.129725][info][3393][OpenNIHostProtocol.cpp:567] Hardware versions: FW=5.8.23 (14), HW=0, Chip=7, Sensor=0, SYS=12
+[12/01 18:02:08.129939][error][3393][OpenNIHostProtocol.cpp:584] Get usb core type failed!
+[12/01 18:02:08.132083][info][3393][OpenNISensorFirmware.cpp:1185] Sensor serial number:AY2MC31024F
+[12/01 18:02:08.132602][info][3393][OpenNISensorFirmware.cpp:1213] Firmware version RD3013
+[12/01 18:02:08.132977][info][3393][OpenNISensorFirmware.cpp:1219] Device frequency 50
+[12/01 18:02:08.162848][error][3393][OpenNIHostProtocol.cpp:957] Host Protocol sub cmd not supported!
+[12/01 18:02:08.162874][warning][3393][OpenNISensorFirmware.cpp:153] OpenNI2 camera don't support Watchdog function!
+[12/01 18:02:08.162914][info][3393][AbstractDevice.cpp:124] 	- Firmware version: RD3013
+[12/01 18:02:08.162977][info][3393][OpenNIDevice.cpp:33] OpenNI device created! PID: 0x0614, SN: AY2MC31024F
+[12/01 18:02:08.162986][info][3393][DeviceManager.cpp:157] Device created successfully! Name: SV1301S_U3, PID: 0x0614, SN/ID: 
+[12/01 18:02:08.168030][info][3393][OpenNIDevice.cpp:692] IR sensor has been created!
+[12/01 18:02:08.188324][info][3393][OpenNIDevice.cpp:645] Color sensor has been created!
+[12/01 18:02:08.188472][info][3393][OpenNIDevice.cpp:566] Depth sensor has been created!
+[12/01 18:02:08.219995][info][3393][Pipeline.cpp:44] Pipeline created with device: {name: SV1301S_U3, sn: AY2MC31024F}, @0x724C1023F7D0
+[12/01 18:02:08.220378][info][3393][Pipeline.cpp:239] Try to start streams!
+[12/01 18:02:08.234440][info][3393][VideoSensor.cpp:662] start OB_SENSOR_COLOR stream with profile: {type: OB_STREAM_COLOR, format: OB_FORMAT_MJPG, width: 640, height: 480, fps: 30}
+[12/01 18:02:08.690639][info][3393][Pipeline.cpp:252] Start streams done!
+[12/01 18:02:08.690711][info][3393][Pipeline.cpp:235] Pipeline start done!
+[12/01 18:47:13.237264][info][3239][Pipeline.cpp:362] Try to stop pipeline!
+[12/01 18:47:13.237349][info][3239][Pipeline.cpp:334] Try to stop streams!
+[12/01 18:47:13.319695][info][3239][VideoSensor.cpp:771] Video sensor stopped, @OB_SENSOR_COLOR
+[12/01 18:47:13.319788][info][3239][Pipeline.cpp:347] Sensor stream stopped, sensorType=OB_SENSOR_COLOR
+[12/01 18:47:13.426257][warning][3398][OpenNIUSBLinux.cpp:244] Endpoint  0x82, Buffer1: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:47:13.526688][warning][3398][OpenNIUSBLinux.cpp:244] Endpoint  0x82, Buffer13: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:47:13.526815][warning][3398][OpenNIUSBLinux.cpp:203] exist(0) read thread(14)
+[12/01 18:47:13.527023][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527069][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527088][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527105][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527149][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527168][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527184][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527200][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527216][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527232][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527249][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527265][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527281][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527298][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527314][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.527330][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:130, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.529299][error][3239][OpenNIVideoSensor.cpp:715] OpenNI IR  stream stop failed!
+[12/01 18:47:13.529755][error][3239][OpenNIVideoSensor.cpp:731] OpenNI IR stream stop completed.
+[12/01 18:47:13.529800][info][3239][Pipeline.cpp:347] Sensor stream stopped, sensorType=OB_SENSOR_IR
+[12/01 18:47:13.639678][warning][3397][OpenNIUSBLinux.cpp:244] Endpoint  0x81, Buffer9: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:47:13.740167][warning][3397][OpenNIUSBLinux.cpp:244] Endpoint  0x81, Buffer7: Failed waiting on asynch transfer event:OB_EVENT_TIMEOUT
+[12/01 18:47:13.740283][warning][3397][OpenNIUSBLinux.cpp:203] exist(0) read thread(8)
+[12/01 18:47:13.740501][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740571][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740592][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740636][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740654][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740670][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740687][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740703][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740719][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740735][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740752][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740769][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740786][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740801][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740817][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.740832][warning][3239][MessengerLibusb.cpp:82] usb_request_cancel returned error, endpoint:129, error:Inappropriate ioctl for device, number:25 
+[12/01 18:47:13.742042][error][3239][OpenNIVideoSensor.cpp:715] OpenNI Depth  stream stop failed!
+[12/01 18:47:13.745046][error][3239][OpenNIVideoSensor.cpp:731] OpenNI Depth stream stop completed.
+[12/01 18:47:13.745145][info][3239][Pipeline.cpp:347] Sensor stream stopped, sensorType=OB_SENSOR_DEPTH
+[12/01 18:47:13.745172][info][3239][Pipeline.cpp:353] Stop streams done!
+[12/01 18:47:13.745815][info][3239][Pipeline.cpp:391] Stop pipeline done!
+[12/01 18:47:13.912252][info][3239][Pipeline.cpp:72] Pipeline destroyed! @0x724C1023F7D0
+[12/01 18:47:13.912595][info][3239][OpenNIDevice.cpp:37] OpenNI device destroyed! PID: 0x0614, SN: AY2MC31024F
+[12/01 18:47:13.912608][info][3239][OpenNIVideoSensor.cpp:1070] OpenNIVideoSensor destroyed! sensorType=OB_SENSOR_IR
+[12/01 18:47:13.912615][info][3239][VideoSensor.cpp:335] VideoSensor destroyed, @OB_SENSOR_COLOR
+[12/01 18:47:13.912621][info][3239][OpenNIVideoSensor.cpp:1070] OpenNIVideoSensor destroyed! sensorType=OB_SENSOR_DEPTH
+[12/01 18:47:13.912824][info][3239][ObUvcDevice.cpp:70] uvc_close done.
+[12/01 18:47:13.912831][info][3239][ObUvcDevice.cpp:72] ~ObUvcDevice done
+[12/01 18:47:13.919972][info][3239][Context.cpp:90] Context destroyed
